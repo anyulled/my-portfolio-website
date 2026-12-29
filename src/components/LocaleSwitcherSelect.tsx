@@ -68,7 +68,7 @@ export default function LocaleSwitcherSelect({
         <SelectPortal>
           <SelectContent
             align="end"
-            className="min-w-32 overflow-hidden rounded-sm py-1 shadow-md"
+            className="min-w-32 overflow-hidden rounded-sm bg-popover py-1 text-popover-foreground shadow-md"
             position="popper"
           >
             <SelectViewport>
