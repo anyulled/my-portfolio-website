@@ -66,7 +66,7 @@ export default function AnimatedPackages({
         return (
           <div
             key={packageKey}
-            className="package-card dark:bg-neutral-800 bg-neutral-100 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row"
+            className="package-card bg-card text-card-foreground rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row"
           >
             <div className="md:w-7/12 relative">
               <Image
@@ -78,10 +78,10 @@ export default function AnimatedPackages({
               />
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900 to-transparent"></div>
               <div className="absolute bottom-0 left-0 right-0 p-6">
-                <h2 className="text-2xl md:text-3xl mb-2">{pkg.name}</h2>
-                <p className="text-4xl md:text-5xl text-primary-foreground">
-                  {pkg.price}
-                </p>
+                <h2 className="text-2xl md:text-3xl mb-2 text-white">
+                  {pkg.name}
+                </h2>
+                <p className="text-4xl md:text-5xl text-white">{pkg.price}</p>
               </div>
             </div>
             <div className="md:w-5/12 p-3 flex flex-col justify-between">

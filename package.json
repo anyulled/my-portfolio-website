@@ -155,6 +155,7 @@
     "braces": "npm:@dieub/braces-depth-guard@3.0.3-pn.2",
     "@tailwindcss/typography": {
       "postcss-selector-parser": "7.1.7"
-    }
+    },
+    "parse5": "8.1.1"
   }
 }

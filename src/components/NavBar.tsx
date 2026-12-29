@@ -149,7 +149,7 @@ export default function NavBar() {
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
-                <Menu className="h-6 w-6 dark:text-foreground text-neutral-800" />
+                <Menu className="h-6 w-6" />
                 <span className="sr-only">{t("nav_bar.open_menu")}</span>
               </Button>
             </SheetTrigger>
@@ -166,7 +166,7 @@ export default function NavBar() {
                 <NavLinks navLinks={navLinks} handleNavClick={handleNavClick} />
                 <Button
                   onClick={handleBookNow}
-                  className="mt-4 bg-pantone-fig dark:bg-pantone-fig"
+                  className="mt-4 bg-primary text-primary-foreground"
                 >
                   {t("nav_bar.book_now")}
                 </Button>

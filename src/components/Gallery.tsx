@@ -152,11 +152,7 @@ export default function Gallery({
               onClick={onPhotoClick}
             />
           ) : (
-            <div
-              className={
-                "dark:text-neutral-300 text-neutral-800 text-center text-lg"
-              }
-            >
+            <div className={"text-foreground text-center text-lg"}>
               {t("no_photos")}
             </div>
           )}

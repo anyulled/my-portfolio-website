@@ -12,12 +12,6 @@ const config = {
   theme: {
     extend: {
       colors: {
-        "pantone-cloud-dancer": "#f0eee9",
-        "pantone-stretch-limo": "#2b2c30",
-        "pantone-scarlet-smile": "#9f2436",
-        "pantone-satin-slipper": "#948a77",
-        "pantone-fig": "#532e3b",
-        "pantone-chicory-coffee": "#4b342f",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         card: {

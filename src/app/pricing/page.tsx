@@ -251,7 +251,7 @@ export default async function PricingPage() {
               {t("general_conditions")}
             </h2>
           </FadeInTitle>
-          <div className="dark:bg-neutral-800 bg-neutral-100 rounded-lg shadow-lg p-6">
+          <div className="bg-card text-card-foreground rounded-lg shadow-lg p-6">
             <ul className="space-y-4">
               <li className="flex items-start">
                 <span className="mr-2 text-primary mt-1">

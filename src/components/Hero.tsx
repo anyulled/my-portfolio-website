@@ -95,17 +95,17 @@ export default function Hero({ image }: Readonly<HeroProps>) {
           />
         </div>
       )}
-      <div className="relative z-10 text-center">
+      <div className="relative z-10 rounded-3xl bg-black/55 text-center shadow-[0_0_3rem_2rem_rgb(0_0_0_/_0.55)]">
         <h1
           ref={titleRef}
-          className={`${dancingScript.className} text-5xl md:text-7xl font-bold mb-4 text-foreground shadow-background dark:shadow-muted dark:text-white text-shadow-default`}
+          className={`${dancingScript.className} text-5xl md:text-7xl font-bold mb-4 text-white text-shadow-default`}
           style={{ opacity: 0 }}
         >
           Sensuelle Boudoir
         </h1>
         <p
           ref={subtitleRef}
-          className={`${arefRuqaa.className} text-2xl md:text-3xl text-neutral-300 shadow-foreground dark:text-neutral-200 dark:shadow-muted-foreground text-shadow-sm`}
+          className={`${arefRuqaa.className} text-2xl md:text-3xl text-white text-shadow-sm`}
           style={{ opacity: 0 }}
         >
           {t("capture_your_essence")}

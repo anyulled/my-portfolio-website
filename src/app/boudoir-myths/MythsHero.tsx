@@ -93,7 +93,7 @@ export default function MythsHero({ heroImage }: Readonly<MythsHeroProps>) {
       ref={heroRef}
       className="relative h-[70vh] min-h-[600px] w-full overflow-hidden"
     >
-      <div className="absolute inset-0 bg-primary/80 dark:bg-primary/90">
+      <div className="absolute inset-0 bg-[#101C1E]">
         <Image
           src={heroImage.srcSet[0].src}
           alt={t("alt")}
@@ -110,14 +110,12 @@ export default function MythsHero({ heroImage }: Readonly<MythsHeroProps>) {
           className={`${dancingScript.className} text-4xl md:text-6xl font-serif text-white mb-6 leading-tight`}
         >
           {t("title1")}
-          <span className="block text-primary-foreground/90 text-shadow-lg">
-            {t("title2")}
-          </span>
+          <span className="block text-white text-shadow-lg">{t("title2")}</span>
         </h1>
 
         <p
           ref={subtitleRef}
-          className={`${arefRuqaa.className} text-xl md:text-2xl text-primary-foreground/90 font-light max-w-4xl mb-12`}
+          className={`${arefRuqaa.className} text-xl md:text-2xl text-white font-light max-w-4xl mb-12`}
         >
           {t("subtitle")}
         </p>
@@ -127,20 +125,16 @@ export default function MythsHero({ heroImage }: Readonly<MythsHeroProps>) {
           className="flex justify-center items-center space-x-12"
         >
           <div className="text-center">
-            <div className="w-16 h-16 bg-pantone-satin-slipper/20 rounded-full flex items-center justify-center mx-auto mb-3">
-              <X className="h-8 w-8 text-pantone-satin-slipper" />
+            <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+              <X className="h-8 w-8 text-white" />
             </div>
-            <p className="text-primary-foreground/90 text-sm">
-              {t("label_myths")}
-            </p>
+            <p className="text-white text-sm">{t("label_myths")}</p>
           </div>
           <div className="text-center">
             <div className="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-3">
-              <Check className="h-8 w-8 text-green-300" />
+              <Check className="h-8 w-8 text-white" />
             </div>
-            <p className="text-primary-foreground/90 text-sm">
-              {t("label_truth")}
-            </p>
+            <p className="text-white text-sm">{t("label_truth")}</p>
           </div>
         </div>
       </div>

@@ -17,71 +17,58 @@ body {
 
 @layer base {
   :root {
-    --background: 43 19% 93%;
-    /* Cloud Dancer */
-    --foreground: 228 5% 18%;
-    /* Stretch Limo */
-    --card: 43 19% 93%;
-    --card-foreground: 228 5% 18%;
-    --popover: 43 19% 93%;
-    --popover-foreground: 228 5% 18%;
-    --primary: 39 12% 52%;
-    /* Satin Slipper */
-    --primary-foreground: 43 19% 93%;
-    --secondary: 30 14% 60%;
-    /* Satin Slipper approx */
-    --secondary-foreground: 228 5% 18%;
-    --muted: 30 14% 90%;
-    /* Lighter Satin Slipper */
-    --muted-foreground: 228 5% 45%;
-    --accent: 334 29% 25%;
-    /* Fig approx */
-    --accent-foreground: 43 19% 93%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 228 5% 85%;
-    --input: 228 5% 85%;
-    --ring: 39 12% 52%;
+    --background: 180 42.857% 97.255%;
+    --foreground: 187.826 31.507% 14.314%;
+    --card: 0 0% 100%;
+    --card-foreground: 187.826 31.507% 14.314%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 187.826 31.507% 14.314%;
+    --primary: 182.222 63.78% 24.902%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 181.714 47.945% 85.686%;
+    --secondary-foreground: 187.826 31.507% 14.314%;
+    --muted: 180 36.842% 92.549%;
+    --muted-foreground: 187.5 20% 31.373%;
+    --accent: 182.368 45.238% 67.059%;
+    --accent-foreground: 187.826 31.507% 14.314%;
+    --destructive: 353.793 67.442% 42.157%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 181.935 31.313% 80.588%;
+    --input: 181.935 31.313% 80.588%;
+    --ring: 182.727 53.012% 32.549%;
+    --chart-1: 182.222 63.78% 24.902%;
+    --chart-2: 182.727 53.012% 32.549%;
+    --chart-3: 182.368 45.238% 67.059%;
+    --chart-4: 187.5 20% 31.373%;
+    --chart-5: 182.034 49.58% 76.667%;
     --radius: 0.5rem;
-    --chart-1: 39 12% 52%;
-    --chart-2: 30 14% 60%;
-    --chart-3: 334 29% 25%;
-    --chart-4: 22 23% 24%;
-    /* Chicory Coffee */
-    --chart-5: 43 19% 80%;
   }
 
   .dark {
-    --background: 228 5% 18%;
-    /* Stretch Limo */
-    --foreground: 43 19% 93%;
-    /* Cloud Dancer */
-    --card: 228 5% 18%;
-    --card-foreground: 43 19% 93%;
-    --popover: 228 5% 18%;
-    --popover-foreground: 43 19% 93%;
-    --primary: 39 12% 52%;
-    /* Satin Slipper */
-    --primary-foreground: 43 19% 93%;
-    --secondary: 22 23% 24%;
-    /* Chicory Coffee */
-    --secondary-foreground: 43 19% 93%;
-    --muted: 22 23% 15%;
-    /* Darker Chicory */
-    --muted-foreground: 43 19% 60%;
-    --accent: 334 29% 25%;
-    /* Fig */
-    --accent-foreground: 43 19% 93%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 22 23% 24%;
-    --input: 22 23% 24%;
-    --ring: 39 12% 52%;
-    --chart-1: 39 12% 52%;
-    --chart-2: 30 14% 60%;
-    --chart-3: 334 29% 25%;
-    --chart-4: 22 23% 24%;
-    --chart-5: 43 19% 80%;
+    --background: 188.571 30.435% 9.02%;
+    --foreground: 180 44% 95.098%;
+    --card: 188.571 29.577% 13.922%;
+    --card-foreground: 180 44% 95.098%;
+    --popover: 188.571 29.577% 13.922%;
+    --popover-foreground: 180 44% 95.098%;
+    --primary: 182.368 45.238% 67.059%;
+    --primary-foreground: 188.571 30.435% 9.02%;
+    --secondary: 185 32.727% 21.569%;
+    --secondary-foreground: 180 44% 95.098%;
+    --muted: 187.2 28.09% 17.451%;
+    --muted-foreground: 184.286 19.444% 71.765%;
+    --accent: 182.034 49.58% 76.667%;
+    --accent-foreground: 188.571 30.435% 9.02%;
+    --destructive: 355.238 100% 75.294%;
+    --destructive-foreground: 188.571 30.435% 9.02%;
+    --border: 185.143 25.18% 27.255%;
+    --input: 185.143 25.18% 27.255%;
+    --ring: 182.368 45.238% 67.059%;
+    --chart-1: 182.368 45.238% 67.059%;
+    --chart-2: 182.034 49.58% 76.667%;
+    --chart-3: 182.727 53.012% 32.549%;
+    --chart-4: 184.286 19.444% 71.765%;
+    --chart-5: 182.222 63.78% 24.902%;
   }
 }
 
