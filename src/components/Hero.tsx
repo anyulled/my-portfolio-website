@@ -95,7 +95,7 @@ export default function Hero({ image }: Readonly<HeroProps>) {
           />
         </div>
       )}
-      <div className="relative z-10 text-center">
+      <div className="relative z-10 rounded-3xl bg-black/55 text-center shadow-[0_0_3rem_2rem_rgb(0_0_0_/_0.55)]">
         <h1
           ref={titleRef}
           className={`${dancingScript.className} text-5xl md:text-7xl font-bold mb-4 text-white text-shadow-default`}

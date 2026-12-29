@@ -194,9 +194,11 @@ describe("InstagramInbox", () => {
         "The inbox is temporarily unavailable.",
       ),
     );
-    fireEvent.click(
-      screen.getByRole("button", { name: "Retry loading conversations" }),
-    );
+    const retryButton = screen.getByRole("button", {
+      name: "Retry loading conversations",
+    });
+    expect(retryButton).toHaveClass("bg-background", "text-foreground");
+    fireEvent.click(retryButton);
 
     await waitFor(() =>
       expect(
