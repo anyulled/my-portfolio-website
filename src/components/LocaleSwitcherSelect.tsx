@@ -75,12 +75,12 @@ export default function LocaleSwitcherSelect({
               {items.map((item) => (
                 <SelectItem
                   key={item.value}
-                  className="flex cursor-default items-center px-3 py-2 text-base data-highlighted:bg-neutral-100"
+                  className="flex cursor-default items-center px-3 py-2 text-base data-highlighted:bg-muted"
                   value={item.value}
                 >
                   <div className="mr-2 w-4">
                     {item.value === defaultValue && (
-                      <CheckIcon className="h-5 w-5 text-neutral-800" />
+                      <CheckIcon className="h-5 w-5 text-foreground" />
                     )}
                   </div>
                   <span className="dark:text-foreground text-foreground">

@@ -19,7 +19,7 @@ export default function Loading() {
           className={`text-4xl md:text-6xl lg:text-8xl ${dancingScript.className} text-transparent bg-clip-text`}
           style={{
             backgroundImage:
-              "linear-gradient(90deg, #fbbf24, #f59e0b, #d97706, #f59e0b, #fbbf24)",
+              "linear-gradient(90deg, hsl(var(--primary)), hsl(var(--ring)), hsl(var(--primary)))",
             backgroundSize: "200% 100%",
           }}
           animate={{
